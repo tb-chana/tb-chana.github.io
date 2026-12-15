@@ -531,7 +531,7 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
       <div class="rgroup reveal"><i class="bi bi-cpu"></i><h3>Machine learning</h3><span class="rline"></span></div>
 
       <!-- 01 Diffusion concept removal -->
-      <article class="card glow lift rcard wide reveal">
+      <article class="card glow lift rcard reveal">
         <div class="art" aria-hidden="true">
           <svg viewBox="0 0 160 100">
             <ellipse class="contour" cx="104" cy="42" rx="44" ry="28"/>
@@ -556,7 +556,7 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
       </article>
 
       <!-- 02 Medical active learning -->
-      <article class="card glow lift rcard wide reveal" style="transition-delay:.08s">
+      <article class="card glow lift rcard reveal" style="transition-delay:.08s">
         <div class="art" aria-hidden="true">
           <svg viewBox="0 0 160 100">
             <rect class="frame" x="8" y="8" width="144" height="84" rx="9"/>
@@ -579,7 +579,7 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
       </article>
 
       <!-- 03 Diffusion style transfer -->
-      <article class="card glow lift rcard wide reveal">
+      <article class="card glow lift rcard reveal" style="transition-delay:.16s">
         <div class="art" aria-hidden="true">
           <svg viewBox="0 0 160 100">
             <rect class="noise-fill" x="10" y="26" width="44" height="44" rx="6"/>
@@ -602,30 +602,9 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
         </div>
       </article>
 
-      <!-- 04 Textile defect detection -->
-      <article class="card glow lift rcard wide reveal" style="transition-delay:.08s">
-        <div class="art" aria-hidden="true">
-          <svg viewBox="0 0 160 100">
-            <rect class="panel" x="14" y="22" width="52" height="52" rx="6"/><rect class="frame" x="14" y="22" width="52" height="52" rx="6"/>
-            <rect class="panel" x="94" y="22" width="52" height="52" rx="6"/><rect class="frame" x="94" y="22" width="52" height="52" rx="6"/>
-            <g class="tick"><path d="M24 22v52"/><path d="M36 22v52"/><path d="M48 22v52"/><path d="M14 34h52"/><path d="M14 48h52"/><path d="M14 62h52"/>
-            <path d="M104 22v52"/><path d="M116 22v52"/><path d="M128 22v52"/><path d="M94 34h52"/><path d="M94 48h52"/><path d="M94 62h52"/></g>
-            <path class="s thin" d="M72 48h14"/><path class="s thin" d="M82 44l4 4-4 4"/>
-            <circle class="pulse" cx="124" cy="42" r="3.2"/><circle class="ring" cx="124" cy="42" r="9"/>
-            <text class="lbl" x="22" y="88">reference</text><text class="lbl" x="104" y="88">defect</text>
-          </svg>
-        </div>
-        <div class="rbody">
-          <div class="rmeta"><span class="rnum">04</span><span class="rkind">Machine vision</span></div>
-          <h3>Automated defect detection</h3>
-          <p>A machine-vision pipeline that registers each fabric image to a reference and flags defects using the rank of a Sylvester matrix, reaching 93.4% accuracy and 95.8% precision.</p>
-          <div class="tags"><span>J. Sensors 2021</span><span>Image processing</span><span>Quality control</span></div>
-        </div>
-      </article>
-
       <div class="rgroup reveal"><i class="bi bi-robot"></i><h3>Robotics</h3><span class="rline"></span></div>
 
-      <!-- 05 RL control -->
+      <!-- 04 RL control -->
       <article class="card glow lift rcard wide reveal">
         <div class="art" aria-hidden="true">
           <svg viewBox="0 0 160 100">
@@ -638,14 +617,14 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
           </svg>
         </div>
         <div class="rbody">
-          <div class="rmeta"><span class="rnum">05</span><span class="rkind">Reinforcement learning · Control</span></div>
+          <div class="rmeta"><span class="rnum">04</span><span class="rkind">Reinforcement learning · Control</span></div>
           <h3>Sim-to-real deep RL for multi-robot formation control</h3>
           <p>A PPO policy trained in NVIDIA Isaac Sim with domain randomization runs onboard each robot and follows the vector field of a provably safe formation planner. In simulation it reached formation faster and kept robots farther apart than waypoint and PID baselines, and field trials confirmed it.</p>
           <div class="tags"><span>RA-L (review)</span><span>Isaac Sim</span><span>Sim-to-real</span></div>
         </div>
       </article>
 
-      <!-- 06 Multi-robot formations -->
+      <!-- 05 Multi-robot formations -->
       <article class="card glow lift rcard wide reveal" style="transition-delay:.08s">
         <div class="art" aria-hidden="true">
           <svg viewBox="0 0 160 100">
@@ -656,14 +635,14 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
           </svg>
         </div>
         <div class="rbody">
-          <div class="rmeta"><span class="rnum">06</span><span class="rkind">Multi-robot</span></div>
+          <div class="rmeta"><span class="rnum">05</span><span class="rkind">Multi-robot</span></div>
           <h3>Multi-robot formation control</h3>
           <p>Navigation-function formation control that lets a fleet hold its shape while drifting with the current, avoiding collisions with each other and with shorelines. Bifurcation-driven dynamics switch the swarm between behaviors. Field-tested with fleets of up to 13 robots.</p>
           <div class="tags"><span>ANTS 2026 · Best Paper Finalist</span><span>OCEANS 2025</span></div>
         </div>
       </article>
 
-      <!-- 07 State estimation -->
+      <!-- 06 State estimation -->
       <article class="card glow lift rcard wide reveal">
         <div class="art" aria-hidden="true">
           <svg viewBox="0 0 160 100">
@@ -677,14 +656,14 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
           </svg>
         </div>
         <div class="rbody">
-          <div class="rmeta"><span class="rnum">07</span><span class="rkind">Estimation · Sensor fusion</span></div>
+          <div class="rmeta"><span class="rnum">06</span><span class="rkind">Estimation · Sensor fusion</span></div>
           <h3>State estimation &amp; cooperative sensing</h3>
           <p>Hybrid visual-inertial odometry that stays robust when vision fails underwater, system identification from field data, and a cooperative Kalman filter that fuses readings across a robot team to map temperature and salinity, benchmarked against Gaussian process regression.</p>
           <div class="tags"><span>OCEANS 2023</span><span>MED 2024</span><span>JIRS (review)</span></div>
         </div>
       </article>
 
-      <!-- 08 Pivot robot coverage -->
+      <!-- 07 Pivot robot coverage -->
       <article class="card glow lift rcard wide reveal" style="transition-delay:.08s">
         <div class="art" aria-hidden="true">
           <svg viewBox="0 0 160 100">
@@ -701,7 +680,7 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
           </svg>
         </div>
         <div class="rbody">
-          <div class="rmeta"><span class="rnum">08</span><span class="rkind">Deep RL · Coverage</span></div>
+          <div class="rmeta"><span class="rnum">07</span><span class="rkind">Deep RL · Coverage</span></div>
           <h3>Deep RL for uniform field coverage</h3>
           <p>A PPO agent sets the speed of a robot riding a center-pivot irrigation arm, so it covers the field far more evenly and leaves fewer gaps than simple back-and-forth motion.</p>
           <div class="tags"><span>PPO</span><span>Precision agriculture</span><span>Ongoing</span></div>
