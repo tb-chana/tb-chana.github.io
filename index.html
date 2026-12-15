@@ -201,6 +201,11 @@ section { position: relative; padding: 96px 0; }
 .bio { padding: 32px; font-size: 16.5px; color: color-mix(in srgb, var(--text) 86%, transparent); }
 .bio p + p { margin-top: 14px; }
 .bio strong { color: var(--text); }
+.bio .bio-h { margin-top: 18px; font-family: var(--mono); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--a2); }
+.bio-list { list-style: none; margin: 8px 0 0; padding: 0; }
+.bio-list + p { margin-top: 14px; }
+.bio-list li { position: relative; padding: 5px 0 5px 22px; }
+.bio-list li::before { content: ""; position: absolute; left: 4px; top: 14px; width: 7px; height: 7px; border-radius: 50%; background: var(--grad); }
 .news { padding: 26px; }
 .news h3 { font-size: 18px; display: flex; align-items: center; gap: 9px; margin-bottom: 14px; }
 .news h3 i { color: var(--a2); }
@@ -530,18 +535,25 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
     </div>
     <div class="about-grid">
       <div class="card glow bio reveal">
-        <p>I am a Ph.D. candidate at the <a href="https://www.udel.edu/" target="_blank" rel="noopener">University of Delaware</a>, graduating in Spring 2027, working on <strong>Machine Learning</strong> and <strong>Robotics</strong>. I am advised by <a href="https://research.me.udel.edu/~btanner/" target="_blank" rel="noopener">Dr. Bert Tanner</a>. I am also a Collaborative Researcher at the <a href="https://sites.google.com/view/dr-cheung" target="_blank" rel="noopener">Multimedia Information Analysis Laboratory (MIA Lab)</a> at the <a href="https://www.uky.edu/" target="_blank" rel="noopener">University of Kentucky</a>, working with Dr. Sen-ching Samson Cheung.</p>
-        <p>In machine learning, I work on <strong>generative AI</strong> and <strong>label-efficient learning</strong>: structure-preserving style transfer and safe concept removal in <strong>diffusion models</strong>, and <strong>active learning</strong> for medical image segmentation. In robotics, I apply <strong>reinforcement learning</strong>, probabilistic <strong>state estimation</strong> and cooperative control to <strong>multi-robot autonomy</strong>, and test these methods on real robot fleets in the field.</p>
-        <p>Before joining UD, I received my B.Sc. in Engineering from the <a href="https://www.pdn.ac.lk/" target="_blank" rel="noopener">University of Peradeniya</a>, Sri Lanka.</p>
+        <p>I'm a Ph.D. candidate at the <a href="https://www.udel.edu/" target="_blank" rel="noopener">University of Delaware</a>, graduating Spring 2027, who takes <strong>machine learning from research to real systems</strong>. I design generative and label-efficient models, and I train <strong>reinforcement learning</strong> policies in simulation and deploy them on physical robots.</p>
+        <p class="bio-h">Highlights</p>
+        <ul class="bio-list">
+          <li>Training-free concept removal for text-to-image <strong>diffusion models</strong> (TASN)</li>
+          <li><strong>Active learning</strong> that reaches 98.7% of fully supervised performance with 38.4% of the labels (ICIP 2025)</li>
+          <li><strong>Sim-to-real</strong> PPO policies trained in NVIDIA Isaac Sim and running onboard robot fleets</li>
+          <li>Multi-robot formation control field-tested with up to <strong>15 robots</strong>, a <strong>Best Paper Finalist</strong> at ANTS 2026</li>
+        </ul>
+        <p>I work mainly in <strong>Python and PyTorch</strong>, with ROS and NVIDIA Isaac Sim for robotics. I'm advised by <a href="https://research.me.udel.edu/~btanner/" target="_blank" rel="noopener">Dr. Bert Tanner</a> and collaborate with Dr. Sen-ching Samson Cheung's <a href="https://sites.google.com/view/dr-cheung" target="_blank" rel="noopener">MIA Lab</a> at the <a href="https://www.uky.edu/" target="_blank" rel="noopener">University of Kentucky</a>. I also hold an M.S. in Robotics (UD) and a B.Sc. in Engineering (<a href="https://www.pdn.ac.lk/" target="_blank" rel="noopener">University of Peradeniya</a>).</p>
       </div>
       <div class="card news reveal" style="transition-delay:.1s">
         <h3><i class="bi bi-lightning-charge-fill"></i>Latest news</h3>
         <ol>
           <li><time datetime="2026-11">NOV 2026</time><a href="https://arxiv.org/abs/2611.18678" target="_blank" rel="noopener">Not All Steps Matter (TASN)</a>, on concept removal in diffusion models, posted to arXiv.</li>
+          <li><time datetime="2026-10">OCT 2026</time>Revulet, a center-pivot farm robot, deployed at the University of Delaware Dairy Farm.</li>
           <li><time datetime="2026-06">JUN 2026</time><a href="https://link.springer.com/chapter/10.1007/978-3-032-26123-6_13" target="_blank" rel="noopener">Marine Surface Vehicle Formations in Confined Environments</a> named a <b>Best Paper Finalist</b> at ANTS 2026, Darmstadt.</li>
+          <li><time datetime="2026">2026</time>Completed an M.S. in Robotics at the University of Delaware.</li>
           <li><time datetime="2026">2026</time>Three journal papers under review: IEEE RA-L, Control Engineering Practice and J. Intelligent &amp; Robotic Systems.</li>
           <li><time datetime="2025">2025</time>Active-learning paper for skin lesion segmentation published at IEEE ICIP 2025, Anchorage.</li>
-          <li><time datetime="2025">2025</time>ASV swarm paper published at OCEANS 2025 Great Lakes.</li>
         </ol>
       </div>
     </div>
