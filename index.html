@@ -315,6 +315,19 @@ section { position: relative; padding: 96px 0; }
 .skill h3 { font-size: 19px; margin: 18px 0 14px; transition: color .3s; }
 .skill:hover h3 { color: var(--a1); }
 .skill .tags { justify-content: center; margin-top: 0; }
+.skills.three { grid-template-columns: repeat(3, 1fr); }
+.sgroup { margin: 34px 0 20px; }
+.sgroup:first-of-type { margin-top: 0; }
+.service { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.svc { padding: 26px; }
+.svc .top { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+.svc h3 { font-size: 19px; transition: color .3s; }
+.svc:hover h3 { color: var(--a1); }
+.svc ul { list-style: none; margin: 0; padding: 0; }
+.svc li { display: flex; justify-content: space-between; gap: 14px; padding: 10px 0; border-top: 1px solid var(--stroke); font-size: 15px; color: var(--muted); }
+.svc li:first-child { border-top: 0; }
+.svc li b { color: var(--text); font-weight: 600; }
+.svc li .yr { flex: none; font-family: var(--mono); font-size: 12.5px; color: var(--a2); }
 
 /* ================= HONORS ================= */
 .lead { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
@@ -370,6 +383,7 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
   .rcard, .rcard.wide { grid-column: span 1; }
   .rcard.wide { display: flex; } .rcard.wide .art { min-height: 0; height: 170px; margin: 14px 14px 0; } .rcard.wide .rbody { padding: 22px 24px 24px; }
   .skills, .lead { grid-template-columns: 1fr 1fr; }
+  .skills.three { grid-template-columns: 1fr 1fr 1fr; }
   .track { grid-auto-columns: calc((100% - 20px) / 2); }
 }
 @media (max-width: 640px) {
@@ -378,7 +392,7 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
   .avatar { width: 184px; height: 184px; }
   .nav-in { padding: 0 16px; gap: 12px; }
   .brand { font-size: 16px; }
-  .research, .skills, .lead { grid-template-columns: 1fr; }
+  .research, .skills, .skills.three, .lead, .service { grid-template-columns: 1fr; }
   .pub { grid-template-columns: 1fr; }
   .thumb { width: 100%; }
   .xp { grid-template-columns: 1fr; gap: 12px; padding: 22px; }
@@ -409,6 +423,10 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
     <pattern id="noise" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r=".9" style="fill:var(--a2)" opacity=".7"/><circle cx="4.5" cy="4" r=".7" style="fill:var(--a3)" opacity=".6"/></pattern>
   </defs>
   <symbol id="i-spark" viewBox="0 0 24 24"><path d="M11 3l1.9 5.1L18 10l-5.1 1.9L11 17l-1.9-5.1L4 10l5.1-1.9z"/><path d="M18.5 14.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18h10a4 4 0 0 0 .5-7.97A6 6 0 0 0 6.1 9.5 4.25 4.25 0 0 0 7 18z"/></symbol>
+  <symbol id="i-tool" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.1L4 16.7 7.3 20l5.3-5.3a4 4 0 0 0 5.1-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.2a6.5 6.5 0 0 1 3.5 5.8"/></symbol>
+  <symbol id="i-review" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M9 15l2 2 4-4"/></symbol>
   <symbol id="i-code" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></symbol>
   <symbol id="i-robot" viewBox="0 0 24 24"><rect x="5" y="8" width="14" height="11" rx="2.5"/><path d="M12 4v4M9 13h.01M15 13h.01M9.5 16.5h5M3 12v3M21 12v3"/><circle cx="12" cy="3.5" r="1"/></symbol>
   <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></symbol>
@@ -439,6 +457,7 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
       <li><a href="#experience">Experience</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#honors">Honors</a></li>
+      <li><a href="#service">Service</a></li>
       <li><a href="#gallery">Gallery</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -448,7 +467,7 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
     </div>
   </div>
   <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
-    <a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#honors">Honors</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+    <a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#honors">Honors</a><a href="#service">Service</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
   </nav>
 </header>
 
@@ -953,11 +972,18 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
       <h2>What I <span class="g">work with</span></h2>
       <div class="bar"></div>
     </div>
-    <div class="skills">
+    <div class="rgroup sgroup reveal"><i class="bi bi-lightbulb"></i><h3>Research expertise</h3><span class="rline"></span></div>
+    <div class="skills three">
       <div class="card glow lift skill reveal"><span class="gicon"><svg class="ico" aria-hidden="true"><use href="#i-spark"/></svg></span><h3>Machine learning</h3><div class="tags"><span>Diffusion models</span><span>Concept removal</span><span>Active learning</span><span>Self-supervised learning</span><span>Gaussian mixtures</span><span>Segmentation</span></div></div>
       <div class="card glow lift skill reveal" style="transition-delay:.06s"><span class="gicon"><svg class="ico" aria-hidden="true"><use href="#i-robot"/></svg></span><h3>Robotics &amp; control</h3><div class="tags"><span>Reinforcement learning</span><span>Formation control</span><span>Navigation functions</span><span>Adaptive &amp; PID control</span><span>Differential flatness</span><span>System identification</span></div></div>
       <div class="card glow lift skill reveal" style="transition-delay:.12s"><span class="gicon"><svg class="ico" aria-hidden="true"><use href="#i-target"/></svg></span><h3>Estimation</h3><div class="tags"><span>Kalman filtering</span><span>Sensor fusion</span><span>Visual-inertial odometry</span><span>Probabilistic estimation</span></div></div>
-      <div class="card glow lift skill reveal" style="transition-delay:.18s"><span class="gicon"><svg class="ico" aria-hidden="true"><use href="#i-code"/></svg></span><h3>Tools</h3><div class="tags"><span>Python</span><span>PyTorch</span><span>MATLAB</span><span>Simulink</span><span>Git</span><span>Linux</span></div></div>
+    </div>
+    <div class="rgroup sgroup reveal"><i class="bi bi-code-slash"></i><h3>Technical skills</h3><span class="rline"></span></div>
+    <div class="skills">
+      <div class="card glow lift skill reveal"><span class="gicon"><svg class="ico" aria-hidden="true"><use href="#i-code"/></svg></span><h3>Programming languages</h3><div class="tags"><span>Python</span><span>C/C++</span><span>MATLAB</span><span>SQL</span></div></div>
+      <div class="card glow lift skill reveal" style="transition-delay:.06s"><span class="gicon"><svg class="ico" aria-hidden="true"><use href="#i-spark"/></svg></span><h3>ML frameworks</h3><div class="tags"><span>PyTorch</span><span>TensorFlow</span><span>Keras</span><span>Hugging Face Transformers</span><span>OpenCV</span><span>scikit-learn</span></div></div>
+      <div class="card glow lift skill reveal" style="transition-delay:.12s"><span class="gicon"><svg class="ico" aria-hidden="true"><use href="#i-cloud"/></svg></span><h3>Cloud &amp; infrastructure</h3><div class="tags"><span>AWS (SageMaker)</span><span>Google Cloud</span><span>Docker</span><span>MySQL</span></div></div>
+      <div class="card glow lift skill reveal" style="transition-delay:.18s"><span class="gicon"><svg class="ico" aria-hidden="true"><use href="#i-tool"/></svg></span><h3>Robotics &amp; dev tools</h3><div class="tags"><span>ROS</span><span>NVIDIA Isaac Sim</span><span>Simulink</span><span>Git</span><span>Linux</span><span>VS Code</span><span>Jupyter</span></div></div>
     </div>
   </div>
 </section>
@@ -977,6 +1003,36 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
       <article class="card glow lift lcard reveal"><div class="top"><span class="gicon"><svg class="ico" aria-hidden="true"><use href="#i-medal"/></svg></span><div><h3>Full Colours, Sri Lanka University Colours</h3><div class="where">Sri Lanka Universities Sports Association · 2017</div></div></div></article>
       <article class="card glow lift lcard reveal" style="transition-delay:.06s"><div class="top"><span class="gicon"><svg class="ico" aria-hidden="true"><use href="#i-medal"/></svg></span><div><h3>Full Colours, Colours Awarding Ceremony</h3><div class="where">University of Peradeniya · 2016 &ndash; 2017</div></div></div></article>
       <article class="card glow lift lcard reveal" style="transition-delay:.12s"><div class="top"><span class="gicon"><svg class="ico" aria-hidden="true"><use href="#i-cap"/></svg></span><div><h3>Mahapola Merit Scholarship</h3><div class="where">Sri Lanka · 2012</div></div></div><p>For performance in the GCE Advanced Level Examination.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICE ================= -->
+<section id="service">
+  <div class="container">
+    <div class="sec-title reveal">
+      <div class="kicker">Professional activities</div>
+      <h2>Service and <span class="g">memberships</span></h2>
+      <div class="bar"></div>
+    </div>
+    <div class="service">
+      <article class="card glow lift svc reveal">
+        <div class="top"><span class="gicon"><svg class="ico" aria-hidden="true"><use href="#i-review"/></svg></span><h3>Conference reviewer</h3></div>
+        <ul>
+          <li><span><b>ICRA</b> &middot; IEEE International Conference on Robotics and Automation</span><span class="yr">2023&ndash;2025</span></li>
+          <li><span><b>IROS</b> &middot; IEEE/RSJ International Conference on Intelligent Robots and Systems</span><span class="yr">2023&ndash;2024</span></li>
+          <li><span><b>ICIP</b> &middot; IEEE International Conference on Image Processing</span><span class="yr">2025</span></li>
+        </ul>
+      </article>
+      <article class="card glow lift svc reveal" style="transition-delay:.08s">
+        <div class="top"><span class="gicon"><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg></span><h3>Memberships</h3></div>
+        <ul>
+          <li><span><b>IEEE</b> &middot; Institute of Electrical and Electronics Engineers</span></li>
+          <li><span><b>IEEE RAS</b> &middot; Robotics and Automation Society</span></li>
+          <li><span><b>IEEE CSS</b> &middot; Control Systems Society</span></li>
+          <li><span><b>IESL</b> &middot; Institution of Engineers, Sri Lanka</span></li>
+        </ul>
+      </article>
     </div>
   </div>
 </section>
@@ -1061,7 +1117,7 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
   /* Nav background, scroll progress, active link */
   var nav = document.getElementById('nav'), bar = document.getElementById('progress');
   var links = document.querySelectorAll('.nav-links a');
-  var ids = ['about', 'research', 'experience', 'publications', 'skills', 'honors', 'gallery', 'contact'];
+  var ids = ['about', 'research', 'experience', 'publications', 'skills', 'honors', 'service', 'gallery', 'contact'];
   var secs = ids.map(function (id) { return document.getElementById(id); });
   function onScroll() {
     nav.classList.toggle('scrolled', scrollY > 40);
