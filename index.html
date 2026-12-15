@@ -580,7 +580,7 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
         <div class="rbody">
           <div class="rmeta"><span class="rnum">01</span><span class="rkind">Diffusion · Safety</span></div>
           <h3>Safe concept removal in diffusion models</h3>
-          <p>Timestep-resolved spectral analysis shows that content, object and style concepts fade at different rates during denoising. TASN, a training-free method, suppresses each concept only when it is active, lowering attack success on five red-teaming benchmarks while recovering most of the image-quality loss.</p>
+          <p>A training-free method that suppresses unsafe concepts only at the denoising steps where they matter.</p>
           <div class="tags"><span>arXiv 2026</span><span>Training-free</span><span>Concept removal</span></div>
         </div>
       </article>
@@ -603,7 +603,7 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
         <div class="rbody">
           <div class="rmeta"><span class="rnum">02</span><span class="rkind">Medical imaging · Active learning</span></div>
           <h3>Label-efficient medical segmentation</h3>
-          <p>TAIAL warm-starts active learning with self-supervised features, then picks samples by clustering and entropy ranking. On ISIC 2017 skin-lesion segmentation it reaches 98.7% of fully supervised performance with only 38.4% of the labels.</p>
+          <p>Active learning with self-supervised warm starts that approaches full supervision using far fewer labels.</p>
           <div class="tags"><span>ICIP 2025</span><span>Self-supervised</span><span>Segmentation</span></div>
         </div>
       </article>
@@ -627,7 +627,7 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
         <div class="rbody">
           <div class="rmeta"><span class="rnum">03</span><span class="rkind">Diffusion · Style transfer</span></div>
           <h3>Structure-preserving style transfer</h3>
-          <p>Implicit neural style fields, additive prior injection and regularized latent guidance for fine-grained appearance control from pure noise while keeping content structure.</p>
+          <p>Training-free diffusion guidance for fine-grained style control that keeps content structure intact.</p>
           <div class="tags"><span>Diffusion models</span><span>Implicit neural fields</span><span>Ongoing</span></div>
         </div>
       </article>
@@ -649,7 +649,7 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
         <div class="rbody">
           <div class="rmeta"><span class="rnum">04</span><span class="rkind">Reinforcement learning · Control</span></div>
           <h3>Sim-to-real deep RL for multi-robot formation control</h3>
-          <p>A PPO policy trained in NVIDIA Isaac Sim with domain randomization runs onboard each robot and follows the vector field of a provably safe formation planner. In simulation it reached formation faster and kept robots farther apart than waypoint and PID baselines, and field trials confirmed it.</p>
+          <p>PPO policies trained in NVIDIA Isaac Sim and deployed onboard real robots under a provably safe planner.</p>
           <div class="tags"><span>RA-L (review)</span><span>Isaac Sim</span><span>Sim-to-real</span></div>
         </div>
       </article>
@@ -667,7 +667,7 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
         <div class="rbody">
           <div class="rmeta"><span class="rnum">05</span><span class="rkind">Multi-robot</span></div>
           <h3>Multi-robot formation control</h3>
-          <p>Navigation-function formation control that lets a fleet hold its shape while drifting with the current, avoiding collisions with each other and with shorelines. Bifurcation-driven dynamics switch the swarm between behaviors. Field-tested with fleets of up to 13 robots.</p>
+          <p>Fleets that hold formation in currents while avoiding collisions, field-tested with up to 13 robots.</p>
           <div class="tags"><span>ANTS 2026 · Best Paper Finalist</span><span>OCEANS 2025</span></div>
         </div>
       </article>
@@ -688,7 +688,7 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
         <div class="rbody">
           <div class="rmeta"><span class="rnum">06</span><span class="rkind">Estimation · Sensor fusion</span></div>
           <h3>State estimation &amp; cooperative sensing</h3>
-          <p>Hybrid visual-inertial odometry that stays robust when vision fails underwater, system identification from field data, and a cooperative Kalman filter that fuses readings across a robot team to map temperature and salinity, benchmarked against Gaussian process regression.</p>
+          <p>Visual-inertial odometry and cooperative Kalman filtering that stay robust in harsh field conditions.</p>
           <div class="tags"><span>OCEANS 2023</span><span>MED 2024</span><span>JIRS (review)</span></div>
         </div>
       </article>
@@ -712,7 +712,7 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
         <div class="rbody">
           <div class="rmeta"><span class="rnum">07</span><span class="rkind">Deep RL · Coverage</span></div>
           <h3>Deep RL for uniform field coverage</h3>
-          <p>A PPO agent sets the speed of Revulet, a sensing robot riding a center-pivot irrigation arm, so it covers the field far more evenly and leaves fewer gaps than simple back-and-forth motion.</p>
+          <p>PPO speed control for Revulet, a center-pivot farm robot, so it covers the field evenly.</p>
           <div class="tags"><span>PPO</span><span>Precision agriculture</span><span>Ongoing</span></div>
         </div>
       </article>
