@@ -605,7 +605,7 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
       <div class="rgroup reveal"><i class="bi bi-robot"></i><h3>Robotics</h3><span class="rline"></span></div>
 
       <!-- 04 RL & estimation -->
-      <article class="card glow lift rcard wide reveal">
+      <article class="card glow lift rcard reveal">
         <div class="art" aria-hidden="true">
           <svg viewBox="0 0 160 100">
             <path class="s" d="M14 80c20-4 26-30 48-34s34 18 52 8 20-30 32-34"/>
@@ -626,7 +626,7 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
       </article>
 
       <!-- 05 Multi-agent -->
-      <article class="card glow lift rcard wide reveal" style="transition-delay:.08s">
+      <article class="card glow lift rcard reveal" style="transition-delay:.08s">
         <div class="art" aria-hidden="true">
           <svg viewBox="0 0 160 100">
             <g class="arrow"><path d="M16 20l8 4"/><path d="M16 50h9"/><path d="M16 80l8-4"/><path d="M136 20l8 4"/><path d="M136 80l8-4"/><path d="M40 12h9"/><path d="M112 88h9"/></g>
@@ -640,6 +640,30 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
           <h3>Multi-agent systems &amp; cooperative control</h3>
           <p>Formations and swarms of marine vehicles, coordinated with navigation functions and cooperative Kalman filtering for distributed sensing.</p>
           <div class="tags"><span>ANTS 2026</span><span>OCEANS 2025</span><span>JIRS (review)</span></div>
+        </div>
+      </article>
+
+      <!-- 06 Pivot robot coverage -->
+      <article class="card glow lift rcard reveal" style="transition-delay:.16s">
+        <div class="art" aria-hidden="true">
+          <svg viewBox="0 0 160 100">
+            <circle class="contour" cx="62" cy="50" r="40"/>
+            <circle class="contour" cx="62" cy="50" r="27"/>
+            <circle class="contour" cx="62" cy="50" r="14"/>
+            <path class="s" d="M62 50L96 29"/>
+            <circle class="node" cx="62" cy="50" r="4"/>
+            <circle class="pulse" cx="85" cy="36" r="3.2"/>
+            <circle class="ring" cx="85" cy="36" r="9"/>
+            <path class="s thin" d="M101 26A46 46 0 0 1 108 50"/>
+            <path class="s thin" d="M104 46l4 4 4-4"/>
+            <text class="lbl" x="116" y="86">PPO</text>
+          </svg>
+        </div>
+        <div class="rbody">
+          <div class="rmeta"><span class="rnum">06</span><span class="rkind">Deep RL · Coverage</span></div>
+          <h3>Deep RL for uniform field coverage</h3>
+          <p>A PPO agent sets the speed of a robot riding a center-pivot irrigation arm, covering the field evenly: uniformity rises from 47% to 68% and coverage from 92.8% to 96.7% over back-and-forth motion.</p>
+          <div class="tags"><span>PPO</span><span>Precision agriculture</span><span>Ongoing</span></div>
         </div>
       </article>
     </div>
