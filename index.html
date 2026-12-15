@@ -435,8 +435,8 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
     <ul class="nav-links">
       <li><a href="#about">About</a></li>
       <li><a href="#research">Research</a></li>
-      <li><a href="#experience">Experience</a></li>
       <li><a href="#publications">Publications</a></li>
+      <li><a href="#experience">Experience</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#honors">Honors</a></li>
       <li><a href="#gallery">Gallery</a></li>
@@ -448,7 +448,7 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
     </div>
   </div>
   <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
-    <a href="#about">About</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#publications">Publications</a><a href="#skills">Skills</a><a href="#honors">Honors</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+    <a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#honors">Honors</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
   </nav>
 </header>
 
@@ -530,32 +530,8 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
     <div class="research">
       <div class="rgroup reveal"><i class="bi bi-cpu"></i><h3>Machine learning</h3><span class="rline"></span></div>
 
-      <!-- 01 Diffusion style transfer -->
+      <!-- 01 Diffusion as implicit optimization -->
       <article class="card glow lift rcard reveal">
-        <div class="art" aria-hidden="true">
-          <svg viewBox="0 0 160 100">
-            <rect class="noise-fill" x="10" y="26" width="44" height="44" rx="6"/>
-            <rect class="frame" x="10" y="26" width="44" height="44" rx="6"/>
-            <path class="s thin" d="M58 48h12"/><path class="s thin" d="M66 44l4 4-4 4"/>
-            <rect class="panel" x="76" y="18" width="62" height="60" rx="7"/>
-            <rect class="s" x="76" y="18" width="62" height="60" rx="7"/>
-            <circle class="s" cx="124" cy="32" r="5"/>
-            <path class="s" d="M82 70l17-22 11 12 9-9 15 19"/>
-            <path class="s thin" d="M84 40c6-6 12 4 18-2s12 4 18-2" opacity=".7"/>
-            <text class="lbl" x="12" y="86">noise</text>
-            <text class="lbl" x="78" y="92">content + style</text>
-          </svg>
-        </div>
-        <div class="rbody">
-          <div class="rmeta"><span class="rnum">01</span><span class="rkind">Diffusion · Style transfer</span></div>
-          <h3>Structure-preserving style transfer</h3>
-          <p>Implicit neural style fields, additive prior injection and regularized latent guidance for fine-grained appearance control from pure noise while keeping content structure.</p>
-          <div class="tags"><span>Diffusion models</span><span>Implicit neural fields</span><span>Ongoing</span></div>
-        </div>
-      </article>
-
-      <!-- 02 Diffusion as implicit optimization -->
-      <article class="card glow lift rcard reveal" style="transition-delay:.08s">
         <div class="art" aria-hidden="true">
           <svg viewBox="0 0 160 100">
             <ellipse class="contour" cx="104" cy="42" rx="44" ry="28"/>
@@ -572,15 +548,15 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
           </svg>
         </div>
         <div class="rbody">
-          <div class="rmeta"><span class="rnum">02</span><span class="rkind">Diffusion · Safety</span></div>
+          <div class="rmeta"><span class="rnum">01</span><span class="rkind">Diffusion · Safety</span></div>
           <h3>Diffusion as implicit optimization</h3>
           <p>Reading reverse diffusion as an optimization process, and designing adaptive timestep and correction strategies, such as training-free concept removal that acts only at the steps that matter.</p>
           <div class="tags"><span>TASN 2026</span><span>Concept removal</span></div>
         </div>
       </article>
 
-      <!-- 03 Medical active learning -->
-      <article class="card glow lift rcard reveal" style="transition-delay:.16s">
+      <!-- 02 Medical active learning -->
+      <article class="card glow lift rcard reveal" style="transition-delay:.08s">
         <div class="art" aria-hidden="true">
           <svg viewBox="0 0 160 100">
             <rect class="frame" x="8" y="8" width="144" height="84" rx="9"/>
@@ -595,10 +571,34 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
           </svg>
         </div>
         <div class="rbody">
-          <div class="rmeta"><span class="rnum">03</span><span class="rkind">Medical imaging</span></div>
+          <div class="rmeta"><span class="rnum">02</span><span class="rkind">Medical imaging</span></div>
           <h3>AI in medicine &amp; active learning</h3>
           <p>Task-aligned active learning with self-supervised features and adaptive GMM clustering: near fully supervised segmentation at lower annotation cost.</p>
           <div class="tags"><span>ICIP 2025</span><span>Segmentation</span></div>
+        </div>
+      </article>
+
+      <!-- 03 Diffusion style transfer -->
+      <article class="card glow lift rcard reveal" style="transition-delay:.16s">
+        <div class="art" aria-hidden="true">
+          <svg viewBox="0 0 160 100">
+            <rect class="noise-fill" x="10" y="26" width="44" height="44" rx="6"/>
+            <rect class="frame" x="10" y="26" width="44" height="44" rx="6"/>
+            <path class="s thin" d="M58 48h12"/><path class="s thin" d="M66 44l4 4-4 4"/>
+            <rect class="panel" x="76" y="18" width="62" height="60" rx="7"/>
+            <rect class="s" x="76" y="18" width="62" height="60" rx="7"/>
+            <circle class="s" cx="124" cy="32" r="5"/>
+            <path class="s" d="M82 70l17-22 11 12 9-9 15 19"/>
+            <path class="s thin" d="M84 40c6-6 12 4 18-2s12 4 18-2" opacity=".7"/>
+            <text class="lbl" x="12" y="86">noise</text>
+            <text class="lbl" x="78" y="92">content + style</text>
+          </svg>
+        </div>
+        <div class="rbody">
+          <div class="rmeta"><span class="rnum">03</span><span class="rkind">Diffusion · Style transfer</span></div>
+          <h3>Structure-preserving style transfer</h3>
+          <p>Implicit neural style fields, additive prior injection and regularized latent guidance for fine-grained appearance control from pure noise while keeping content structure.</p>
+          <div class="tags"><span>Diffusion models</span><span>Implicit neural fields</span><span>Ongoing</span></div>
         </div>
       </article>
 
@@ -642,92 +642,6 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
           <div class="tags"><span>ANTS 2026</span><span>OCEANS 2025</span><span>JIRS (review)</span></div>
         </div>
       </article>
-    </div>
-  </div>
-</section>
-
-<!-- ================= EXPERIENCE ================= -->
-<section id="experience">
-  <div class="container">
-    <div class="sec-title reveal">
-      <div class="kicker">Experience</div>
-      <h2>Research, teaching and <span class="g">education</span></h2>
-      <div class="bar"></div>
-    </div>
-
-    <div class="xp-group">
-      <h3 class="reveal"><span class="hico"><svg class="ico" aria-hidden="true"><use href="#i-flask"/></svg></span>Research experience</h3>
-      <div class="xp-list">
-        <article class="card glow lift xp reveal">
-          <div class="logo ud"><img src="images/logos/ud.jpeg" alt="" loading="lazy">UD</div>
-          <div>
-            <div class="xp-head"><div><div class="xp-title">Graduate Research Assistant</div><div class="xp-org"><a href="https://www.udel.edu/" target="_blank" rel="noopener">University of Delaware</a> · Newark, DE</div></div><span class="date now">Aug 2022 &ndash; Present</span></div>
-            <ul>
-              <li><b>Learning-based formation control:</b> reinforcement learning-assisted vector field following for formations of autonomous surface vehicles (IEEE RA-L, under review).</li>
-              <li><b>Confined-environment formations:</b> marine surface vehicle formations in confined waters, <b>Best Paper Finalist</b> at ANTS 2026; ASV swarms with bifurcation-driven behaviors (OCEANS 2025).</li>
-              <li><b>Modeling and estimation:</b> differential flatness of ASVs (Control Engineering Practice, under review), vertical profiling in estuaries with AUV networks (JIRS, under review), partial system identification and sensor fusion for the Jaiabot micro-AUV (MED 2024), and hybrid visual-inertial odometry underwater (OCEANS 2023).</li>
-              <li>Field experiments with fleets of Jaiabot micro-AUVs in Delaware rivers, bays and lakes.</li>
-            </ul>
-            <div class="tags"><span>Reinforcement learning</span><span>Formation control</span><span>Kalman filtering</span><span>Sensor fusion</span><span>ASVs / AUVs</span><span>Field robotics</span></div>
-          </div>
-        </article>
-        <article class="card glow lift xp reveal">
-          <div class="logo uky"><img src="images/logos/uk.png" alt="" loading="lazy">UK</div>
-          <div>
-            <div class="xp-head"><div><div class="xp-title">Collaborative Researcher</div><div class="xp-org"><a href="https://sites.google.com/view/dr-cheung" target="_blank" rel="noopener">Multimedia Information Analysis Lab</a>, University of Kentucky</div></div><span class="date now">Jan 2024 &ndash; Present</span></div>
-            <ul>
-              <li><b>Diffusion-model safety:</b> training-free, timestep-adaptive spectral control for concept removal in text-to-image diffusion models (TASN, arXiv 2026, code released).</li>
-              <li><b>Label-efficient segmentation:</b> warm-start active learning with adaptive Gaussian mixture models for skin lesion segmentation (IEEE ICIP 2025, code released).</li>
-            </ul>
-            <div class="tags"><span>Diffusion models</span><span>Concept removal</span><span>Active learning</span><span>GMM</span><span>Medical imaging</span></div>
-          </div>
-        </article>
-      </div>
-    </div>
-
-    <div class="xp-group">
-      <h3 class="reveal"><span class="hico"><svg class="ico" aria-hidden="true"><use href="#i-teach"/></svg></span>Teaching experience</h3>
-      <div class="xp-list">
-        <article class="card glow lift xp reveal">
-          <div class="logo ud"><img src="images/logos/ud.jpeg" alt="" loading="lazy">UD</div>
-          <div>
-            <div class="xp-head"><div><div class="xp-title">Graduate Teaching Assistant</div><div class="xp-org">University of Delaware · Newark, DE</div></div><span class="date">Aug 2021 &ndash; Jul 2022</span></div>
-          </div>
-        </article>
-        <article class="card glow lift xp reveal">
-          <div class="logo upd"><img src="images/logos/peradeniya.png" alt="" loading="lazy">UoP</div>
-          <div>
-            <div class="xp-head"><div><div class="xp-title">Teaching Assistant Professor</div><div class="xp-org">University of Peradeniya · Sri Lanka</div></div><span class="date">Nov 2017 &ndash; Aug 2021</span></div>
-            <p class="note">Research on underwater vehicle control, wave energy conversion and textile defect detection (J. Mechatronics and Robotics 2020, Renewable Energy 2021, Journal of Sensors 2021).</p>
-          </div>
-        </article>
-      </div>
-    </div>
-
-    <div class="xp-group">
-      <h3 class="reveal"><span class="hico"><svg class="ico" aria-hidden="true"><use href="#i-cap"/></svg></span>Education</h3>
-      <div class="xp-list">
-        <article class="card glow lift xp reveal">
-          <div class="logo ud"><img src="images/logos/ud.jpeg" alt="" loading="lazy">UD</div>
-          <div>
-            <div class="xp-head"><div><div class="xp-title">Ph.D., Machine Learning &amp; Robotics (Mechanical Engineering)</div><div class="xp-org">University of Delaware</div></div><span class="date">2021 &ndash; Spring 2027 (expected)</span></div>
-            <p class="note">Advisor: Dr. Bert Tanner</p>
-          </div>
-        </article>
-        <article class="card glow lift xp reveal">
-          <div class="logo ud"><img src="images/logos/ud.jpeg" alt="" loading="lazy">UD</div>
-          <div>
-            <div class="xp-head"><div><div class="xp-title">Master of Science in Robotics (MSR)</div><div class="xp-org">University of Delaware</div></div><span class="date">2026</span></div>
-          </div>
-        </article>
-        <article class="card glow lift xp reveal">
-          <div class="logo upd"><img src="images/logos/peradeniya.png" alt="" loading="lazy">UoP</div>
-          <div>
-            <div class="xp-head"><div><div class="xp-title">B.Sc. in Engineering</div><div class="xp-org">University of Peradeniya, Sri Lanka</div></div><span class="date">2017</span></div>
-            <p class="note">Channa Lalith Maddumage Prize for the best performance in Mechanical Engineering</p>
-          </div>
-        </article>
-      </div>
     </div>
   </div>
 </section>
@@ -897,6 +811,92 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
     -->
 
     <p class="scholar-note reveal">Full list on <a href="https://scholar.google.com/citations?user=NVO2zLEAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>.</p>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE ================= -->
+<section id="experience">
+  <div class="container">
+    <div class="sec-title reveal">
+      <div class="kicker">Experience</div>
+      <h2>Research, teaching and <span class="g">education</span></h2>
+      <div class="bar"></div>
+    </div>
+
+    <div class="xp-group">
+      <h3 class="reveal"><span class="hico"><svg class="ico" aria-hidden="true"><use href="#i-flask"/></svg></span>Research experience</h3>
+      <div class="xp-list">
+        <article class="card glow lift xp reveal">
+          <div class="logo ud"><img src="images/logos/ud.jpeg" alt="" loading="lazy">UD</div>
+          <div>
+            <div class="xp-head"><div><div class="xp-title">Graduate Research Assistant</div><div class="xp-org"><a href="https://www.udel.edu/" target="_blank" rel="noopener">University of Delaware</a> · Newark, DE</div></div><span class="date now">Aug 2022 &ndash; Present</span></div>
+            <ul>
+              <li><b>Learning-based formation control:</b> reinforcement learning-assisted vector field following for formations of autonomous surface vehicles (IEEE RA-L, under review).</li>
+              <li><b>Confined-environment formations:</b> marine surface vehicle formations in confined waters, <b>Best Paper Finalist</b> at ANTS 2026; ASV swarms with bifurcation-driven behaviors (OCEANS 2025).</li>
+              <li><b>Modeling and estimation:</b> differential flatness of ASVs (Control Engineering Practice, under review), vertical profiling in estuaries with AUV networks (JIRS, under review), partial system identification and sensor fusion for the Jaiabot micro-AUV (MED 2024), and hybrid visual-inertial odometry underwater (OCEANS 2023).</li>
+              <li>Field experiments with fleets of Jaiabot micro-AUVs in Delaware rivers, bays and lakes.</li>
+            </ul>
+            <div class="tags"><span>Reinforcement learning</span><span>Formation control</span><span>Kalman filtering</span><span>Sensor fusion</span><span>ASVs / AUVs</span><span>Field robotics</span></div>
+          </div>
+        </article>
+        <article class="card glow lift xp reveal">
+          <div class="logo uky"><img src="images/logos/uk.png" alt="" loading="lazy">UK</div>
+          <div>
+            <div class="xp-head"><div><div class="xp-title">Collaborative Researcher</div><div class="xp-org"><a href="https://sites.google.com/view/dr-cheung" target="_blank" rel="noopener">Multimedia Information Analysis Lab</a>, University of Kentucky</div></div><span class="date now">Jan 2024 &ndash; Present</span></div>
+            <ul>
+              <li><b>Diffusion-model safety:</b> training-free, timestep-adaptive spectral control for concept removal in text-to-image diffusion models (TASN, arXiv 2026, code released).</li>
+              <li><b>Label-efficient segmentation:</b> warm-start active learning with adaptive Gaussian mixture models for skin lesion segmentation (IEEE ICIP 2025, code released).</li>
+            </ul>
+            <div class="tags"><span>Diffusion models</span><span>Concept removal</span><span>Active learning</span><span>GMM</span><span>Medical imaging</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="xp-group">
+      <h3 class="reveal"><span class="hico"><svg class="ico" aria-hidden="true"><use href="#i-teach"/></svg></span>Teaching experience</h3>
+      <div class="xp-list">
+        <article class="card glow lift xp reveal">
+          <div class="logo ud"><img src="images/logos/ud.jpeg" alt="" loading="lazy">UD</div>
+          <div>
+            <div class="xp-head"><div><div class="xp-title">Graduate Teaching Assistant</div><div class="xp-org">University of Delaware · Newark, DE</div></div><span class="date">Aug 2021 &ndash; Jul 2022</span></div>
+          </div>
+        </article>
+        <article class="card glow lift xp reveal">
+          <div class="logo upd"><img src="images/logos/peradeniya.png" alt="" loading="lazy">UoP</div>
+          <div>
+            <div class="xp-head"><div><div class="xp-title">Teaching Assistant Professor</div><div class="xp-org">University of Peradeniya · Sri Lanka</div></div><span class="date">Nov 2017 &ndash; Aug 2021</span></div>
+            <p class="note">Research on underwater vehicle control, wave energy conversion and textile defect detection (J. Mechatronics and Robotics 2020, Renewable Energy 2021, Journal of Sensors 2021).</p>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="xp-group">
+      <h3 class="reveal"><span class="hico"><svg class="ico" aria-hidden="true"><use href="#i-cap"/></svg></span>Education</h3>
+      <div class="xp-list">
+        <article class="card glow lift xp reveal">
+          <div class="logo ud"><img src="images/logos/ud.jpeg" alt="" loading="lazy">UD</div>
+          <div>
+            <div class="xp-head"><div><div class="xp-title">Ph.D., Machine Learning &amp; Robotics (Mechanical Engineering)</div><div class="xp-org">University of Delaware</div></div><span class="date">2021 &ndash; Spring 2027 (expected)</span></div>
+            <p class="note">Advisor: Dr. Bert Tanner</p>
+          </div>
+        </article>
+        <article class="card glow lift xp reveal">
+          <div class="logo ud"><img src="images/logos/ud.jpeg" alt="" loading="lazy">UD</div>
+          <div>
+            <div class="xp-head"><div><div class="xp-title">Master of Science in Robotics (MSR)</div><div class="xp-org">University of Delaware</div></div><span class="date">2026</span></div>
+          </div>
+        </article>
+        <article class="card glow lift xp reveal">
+          <div class="logo upd"><img src="images/logos/peradeniya.png" alt="" loading="lazy">UoP</div>
+          <div>
+            <div class="xp-head"><div><div class="xp-title">B.Sc. in Engineering</div><div class="xp-org">University of Peradeniya, Sri Lanka</div></div><span class="date">2017</span></div>
+            <p class="note">Channa Lalith Maddumage Prize for the best performance in Mechanical Engineering</p>
+          </div>
+        </article>
+      </div>
+    </div>
   </div>
 </section>
 
