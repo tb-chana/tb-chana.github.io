@@ -210,6 +210,11 @@ section { position: relative; padding: 96px 0; }
 .rcard { padding: 0; overflow: hidden; display: flex; flex-direction: column; grid-column: span 2; }
 .rcard.wide { grid-column: span 3; display: grid; grid-template-columns: 46% 1fr; }
 .rcard .rbody { padding: 22px 24px 24px; }
+.rgroup { grid-column: 1 / -1; display: flex; align-items: center; gap: 12px; }
+.rgroup:not(:first-child) { margin-top: 28px; }
+.rgroup i { font-size: 22px; color: var(--a2); }
+.rgroup h3 { font-family: var(--display); font-size: 22px; margin: 0; }
+.rgroup .rline { flex: 1; height: 1px; background: var(--stroke-2); }
 .rcard.wide .rbody { padding: 26px 26px 26px 6px; display: flex; flex-direction: column; justify-content: center; }
 .rcard h3 { font-size: 20px; margin: 8px 0; transition: color .3s; }
 .rcard:hover h3 { color: var(--a1); }
@@ -520,11 +525,13 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
       <div class="kicker">Research</div>
       <h2>What I <span class="g">work on</span></h2>
       <div class="bar"></div>
-      <p>Five threads that connect generative AI, medical imaging and robotics.</p>
+      <p>Two areas: machine learning first, and robotics where I put it to work.</p>
     </div>
     <div class="research">
+      <div class="rgroup reveal"><i class="bi bi-cpu"></i><h3>Machine learning</h3><span class="rline"></span></div>
+
       <!-- 01 Diffusion style transfer -->
-      <article class="card glow lift rcard wide reveal">
+      <article class="card glow lift rcard reveal">
         <div class="art" aria-hidden="true">
           <svg viewBox="0 0 160 100">
             <rect class="noise-fill" x="10" y="26" width="44" height="44" rx="6"/>
@@ -548,7 +555,7 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
       </article>
 
       <!-- 02 Diffusion as implicit optimization -->
-      <article class="card glow lift rcard wide reveal" style="transition-delay:.08s">
+      <article class="card glow lift rcard reveal" style="transition-delay:.08s">
         <div class="art" aria-hidden="true">
           <svg viewBox="0 0 160 100">
             <ellipse class="contour" cx="104" cy="42" rx="44" ry="28"/>
@@ -573,7 +580,7 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
       </article>
 
       <!-- 03 Medical active learning -->
-      <article class="card glow lift rcard reveal">
+      <article class="card glow lift rcard reveal" style="transition-delay:.16s">
         <div class="art" aria-hidden="true">
           <svg viewBox="0 0 160 100">
             <rect class="frame" x="8" y="8" width="144" height="84" rx="9"/>
@@ -595,8 +602,10 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
         </div>
       </article>
 
+      <div class="rgroup reveal"><i class="bi bi-robot"></i><h3>Robotics</h3><span class="rline"></span></div>
+
       <!-- 04 RL & estimation -->
-      <article class="card glow lift rcard reveal" style="transition-delay:.08s">
+      <article class="card glow lift rcard wide reveal">
         <div class="art" aria-hidden="true">
           <svg viewBox="0 0 160 100">
             <path class="s" d="M14 80c20-4 26-30 48-34s34 18 52 8 20-30 32-34"/>
@@ -617,7 +626,7 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
       </article>
 
       <!-- 05 Multi-agent -->
-      <article class="card glow lift rcard reveal" style="transition-delay:.16s">
+      <article class="card glow lift rcard wide reveal" style="transition-delay:.08s">
         <div class="art" aria-hidden="true">
           <svg viewBox="0 0 160 100">
             <g class="arrow"><path d="M16 20l8 4"/><path d="M16 50h9"/><path d="M16 80l8-4"/><path d="M136 20l8 4"/><path d="M136 80l8-4"/><path d="M40 12h9"/><path d="M112 88h9"/></g>
