@@ -156,6 +156,10 @@ section { position: relative; padding: 96px 0; }
 .reveal.in { opacity: 1; transform: none; }
 .no-js .reveal { opacity: 1; transform: none; }
 
+.form-note { display: flex; align-items: flex-start; gap: 8px; margin-top: 12px; font-size: 13.5px; color: var(--dim); }
+.form-note .bi { margin-top: 2px; }
+.form-note a { color: var(--a2); }
+
 /* ================= HERO ================= */
 .hero { min-height: min(100vh, 1000px); display: flex; align-items: center; justify-content: center; padding: 100px 0 80px; text-align: center; }
 .avatar { width: 200px; height: 200px; margin: 0 auto 26px; border-radius: 50%; padding: 4px; position: relative; background: conic-gradient(from 0deg, var(--a1), var(--a2), var(--a3), var(--a4), var(--a1)); animation: spin 9s linear infinite; box-shadow: 0 0 70px -10px color-mix(in srgb, var(--a1) 70%, transparent); }
@@ -1075,7 +1079,7 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
       <div class="kicker">Contact</div>
       <h2>Let's <span class="g">connect</span></h2>
       <div class="bar"></div>
-      <p>Interested in generative AI, active learning or marine robotics, or in a collaboration? I'd be glad to hear from you.</p>
+      <p>Hiring for machine learning, robot learning or autonomy, or interested in a collaboration? I'd be glad to hear from you.</p>
     </div>
     <div class="contact">
       <div class="card glow cinfo reveal">
@@ -1096,6 +1100,7 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
         <label>Subject<input name="subject" type="text"></label>
         <label>Message<textarea name="message" required></textarea></label>
         <button class="btn primary" type="submit"><i class="bi bi-send-fill"></i>Send message</button>
+        <p class="form-note"><i class="bi bi-info-circle"></i><span>Opens your email app with the message filled in. If nothing opens, email me at <a href="mailto:chanaka@udel.edu">chanaka@udel.edu</a>.</span></p>
       </form>
     </div>
   </div>
