@@ -639,9 +639,9 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
         </div>
         <div class="rbody">
           <div class="rmeta"><span class="rnum">05</span><span class="rkind">Reinforcement learning · Control</span></div>
-          <h3>Deep reinforcement learning for multi-robot navigation</h3>
-          <p>An RL policy, running onboard on Raspberry Pi, steers each vehicle along a reference vector field from a provably safe high-level planner, closing the sim-to-real gap in field trials. Complemented by a differential-flatness model for trajectory tracking.</p>
-          <div class="tags"><span>RA-L (review)</span><span>CEP (review)</span><span>Sim-to-real</span></div>
+          <h3>Sim-to-real deep RL for multi-robot formation control</h3>
+          <p>A PPO policy trained in NVIDIA Isaac Sim with domain randomization runs onboard each robot and follows the vector field of a provably safe formation planner. In simulation it reached formation faster and kept robots farther apart than waypoint and PID baselines, and field trials confirmed it.</p>
+          <div class="tags"><span>RA-L (review)</span><span>Isaac Sim</span><span>Sim-to-real</span></div>
         </div>
       </article>
 
