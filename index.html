@@ -158,6 +158,11 @@ section { position: relative; padding: 96px 0; }
 
 .form-note { display: flex; align-items: flex-start; gap: 8px; margin-top: 12px; font-size: 13.5px; color: var(--dim); }
 .form-note .bi { margin-top: 2px; }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.form-status { margin-top: 12px; font-size: 14.5px; font-weight: 500; min-height: 0; }
+.form-status:empty { display: none; }
+.form-status.ok { color: #22c55e; }
+.form-status.err { color: #f87171; }
 .form-note a { color: var(--a2); }
 
 /* ================= HERO ================= */
@@ -1099,8 +1104,10 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
         </div>
         <label>Subject<input name="subject" type="text"></label>
         <label>Message<textarea name="message" required></textarea></label>
-        <button class="btn primary" type="submit"><i class="bi bi-send-fill"></i>Send message</button>
-        <p class="form-note"><i class="bi bi-info-circle"></i><span>Opens your email app with the message filled in. If nothing opens, email me at <a href="mailto:chanaka@udel.edu">chanaka@udel.edu</a>.</span></p>
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn primary" type="submit" id="cfBtn"><i class="bi bi-send-fill"></i><span>Send message</span></button>
+        <p class="form-status" id="cfStatus" role="status" aria-live="polite"></p>
+        <p class="form-note"><i class="bi bi-info-circle"></i><span>Messages go straight to my inbox. You can also email me at <a href="mailto:chanaka@udel.edu">chanaka@udel.edu</a>.</span></p>
       </form>
     </div>
   </div>
@@ -1228,12 +1235,37 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); ba
     try { navigator.clipboard.writeText(v).then(function () { cb.textContent = 'Copied ✓'; setTimeout(function () { cb.textContent = 'Copy'; }, 1800); }, sel); } catch (e) { sel(); }
   });
 
-  /* Contact form: opens the visitor's email app with the message filled in */
-  document.getElementById('cform').addEventListener('submit', function (e) {
-    e.preventDefault();
-    var f = e.target, subj = f.subject.value || ('Message from ' + f.name.value);
+  /* Contact form: sends through Web3Forms; falls back to the visitor's email app */
+  var cf = document.getElementById('cform'), cfBtn = document.getElementById('cfBtn'), cfSt = document.getElementById('cfStatus');
+  function mailtoFallback(f) {
+    var subj = f.subject.value || ('Message from ' + f.name.value);
     var body = f.message.value + '\n\n' + f.name.value + '\n' + f.email.value;
     location.href = 'mailto:chanaka@udel.edu?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(body);
+  }
+  cf.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var f = e.target;
+    if (f.botcheck.checked) return;
+    cfBtn.disabled = true; cfBtn.querySelector('span').textContent = 'Sending\u2026';
+    cfSt.className = 'form-status'; cfSt.textContent = '';
+    var data = {
+      access_key: '135ffcb9-3a5e-40b4-acb6-51051ab4e29a',
+      subject: 'Website: ' + (f.subject.value || ('Message from ' + f.name.value)),
+      from_name: f.name.value, name: f.name.value, email: f.email.value,
+      message: f.message.value, botcheck: false
+    };
+    fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(data) })
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        if (!j.success) throw new Error(j.message || 'Send failed');
+        cfSt.className = 'form-status ok'; cfSt.textContent = 'Thanks! Your message was sent. I\u2019ll get back to you soon.';
+        f.reset();
+      })
+      .catch(function () {
+        cfSt.className = 'form-status err'; cfSt.textContent = 'Couldn\u2019t send right now. Opening your email app instead\u2026';
+        setTimeout(function () { mailtoFallback(f); }, 900);
+      })
+      .then(function () { cfBtn.disabled = false; cfBtn.querySelector('span').textContent = 'Send message'; });
   });
 })();
 </script>
